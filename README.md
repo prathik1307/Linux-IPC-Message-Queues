@@ -110,7 +110,7 @@ int main()
 
 
 ## OUTPUT
-<img width="870" height="473" alt="image" src="https://github.com/user-attachments/assets/f871cf47-e8de-4b56-8f1b-e7192f6d15cc" />
+![Uploading image.png…]()
 
 
 
